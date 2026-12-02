@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local configuration and secrets
+appsettings.Development.json
+appsettings.Local.json
+.env
+.env.*
+!.env.example
+secrets.json
+
+# IDE / OS
+.DS_Store
+Thumbs.db
